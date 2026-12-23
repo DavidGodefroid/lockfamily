@@ -336,6 +336,11 @@ repository's own README and `docs/`; the docs of this repository are:
 | [docs/install.md](docs/install.md) | What the installer installs, where the [versions](docs/install.md#versions) come from, how every signature and digest is [verified](docs/install.md#verification) |
 | [docs/identity.md](docs/identity.md) | The family's visual identity: tokens, fonts, logos |
 | [docs/design-note.md](docs/design-note.md) | Why the site looks like a signed ticket |
+| [docs-site/pages/overview.md](docs-site/pages/overview.md) | The documentation home and the quick start |
+| [docs-site/pages/concepts.md](docs-site/pages/concepts.md) | How Locks, the approval hub, and lea fit together |
+| [docs-site/pages/choose-a-lock.md](docs-site/pages/choose-a-lock.md) | Which Lock to use for each data source |
+| [docs-site/pages/security.md](docs-site/pages/security.md) | The security model and limits for confined and host agents |
+| [docs-site/pages/changelog.md](docs-site/pages/changelog.md) | Where to find each tool's changelog and releases |
 
 ## The Lock Family
 
